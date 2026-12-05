@@ -1,0 +1,9 @@
+Package: com.custom.keyboardcornerradius
+Name: 键盘外层圆角 KeyboardCornerRadius
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 轻量级独立键盘外层圆角插件，支持系统键盘、候选字区域外框及 Safari 等应用。
+Maintainer: Custom
+Author: Custom
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
